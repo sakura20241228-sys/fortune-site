@@ -1,0 +1,17 @@
+# 動画・音声などの重いファイルは Git に入れない
+projects/**
+!projects/.gitkeep
+assets/bgm/*
+assets/se/*
+!assets/**/.gitkeep
+!assets/**/README.md
+config.json
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.m4a
+__pycache__/
+*.pyc
+.DS_Store

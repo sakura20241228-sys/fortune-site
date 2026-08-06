@@ -1,0 +1,4 @@
+# 文字起こし機能を使うときだけ必要です。
+# カット・BGM・効果音だけなら、何もインストールしなくても動きます。
+#   pip install -r requirements.txt
+faster-whisper>=1.0.0

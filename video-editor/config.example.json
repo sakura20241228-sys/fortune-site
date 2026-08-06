@@ -1,0 +1,56 @@
+{
+  "_説明": "このファイルを config.json という名前でコピーして使ってください。書いた項目だけが上書きされます。",
+
+  "cut": {
+    "_説明": "カットの強さの設定。切りすぎるときは silence_db を -40 に、切れないときは -25 にする",
+    "silence_db": -32,
+    "min_silence": 0.55,
+    "pad_start": 0.12,
+    "pad_end": 0.22,
+    "min_keep": 0.3,
+    "merge_gap": 0.2,
+    "remove_fillers": true,
+    "fillers": ["えー", "えーと", "えっと", "あのー", "そのー", "うーん", "なんか", "まあ"]
+  },
+
+  "render": {
+    "_説明": "画質と処理の設定。crf は小さいほど高画質・大きいほど軽い(18〜23がおすすめ)",
+    "video_codec": "libx264",
+    "audio_codec": "aac",
+    "crf": 18,
+    "preset": "medium",
+    "audio_bitrate": "192k",
+    "chunk_size": 120
+  },
+
+  "bgm": {
+    "_説明": "BGM の設定。gain_db は音量(マイナスが大きいほど小さい)",
+    "gain_db": -18,
+    "duck": {
+      "_説明": "しゃべっている間だけ BGM を下げる機能。threshold を上げると下がりにくくなる",
+      "enabled": true,
+      "threshold": 0.06,
+      "ratio": 12,
+      "attack": 15,
+      "release": 350
+    },
+    "fade_in": 2.0,
+    "fade_out": 3.0
+  },
+
+  "se": {
+    "_説明": "効果音の設定。keywords に書いた言葉をしゃべると、その効果音が自動で入る",
+    "gain_db": -8,
+    "keywords": {
+      "すごい": "pop.mp3",
+      "ポイント": "chime.mp3",
+      "まとめ": "whoosh.mp3"
+    }
+  },
+
+  "transcribe": {
+    "_説明": "文字起こしの設定。model は tiny/base/small/medium/large-v3(大きいほど正確だが遅い)",
+    "model": "small",
+    "language": "ja"
+  }
+}

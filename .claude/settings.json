@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/doctor.py)",
+      "Bash(python3 scripts/detect_cuts.py:*)",
+      "Bash(python3 scripts/render_cuts.py:*)",
+      "Bash(python3 scripts/mix_audio.py:*)",
+      "Bash(python3 scripts/plan_se.py:*)",
+      "Bash(python3 scripts/transcribe.py:*)",
+      "Bash(python3 scripts/autoedit.py:*)",
+      "Bash(ffprobe:*)",
+      "Bash(ffmpeg -version)",
+      "Bash(ffmpeg -filters)",
+      "Bash(ls:*)"
+    ]
+  }
+}
